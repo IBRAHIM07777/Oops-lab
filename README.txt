@@ -1,32 +1,30 @@
-C++ OBJECTS AND CLASSES — EXERCISES 1–12
+C++ LAB ASSIGNMENT: LOOPS — SOLUTIONS
 
-Each .cpp file is a separate, complete program. Compile and run one at a time:
-    g++ -std=c++17 01_int_class.cpp -o exercise
-    ./exercise
+Contains 44 separate C++17 source files covering Parts A through G:
+A: for loops (A1-A7)
+B: while loops (B1-B7)
+C: do-while loops (C1-C5)
+D: nested loops and patterns (D1-D9)
+E: break, continue and loop control (E1-E6)
+F: range-based for loops (F1-F5)
+G: challenge problems (G1-G5)
 
-On Windows, run:
-    g++ -std=c++17 01_int_class.cpp -o exercise.exe
-    exercise.exe
+HOW TO COMPILE ONE PROGRAM
+    g++ -std=c++17 -Wall A1_multiplication_table.cpp -o program
+    ./program
 
-Exercise mapping:
-1. Int class with zero/value constructors, display and add.
-2. Tollbooth tracking cars and cash. P = paying, N = non-paying, Q = finish.
-   The textbook asks for Esc; many console input systems do not read Esc with
-   cin >> char, so Q is provided as a practical alternative.
-3. Time class, display in HH:MM:SS, add two time objects.
-4. Employee number and compensation; input and display three employees.
-5. Date class; input and display MM/DD/YY.
-6. Employee class extended with hire date and employee type.
-7. Angle class; degrees, decimal minutes, direction; display angle.
-8. Static object count gives each serial object a sequential number.
-9. Fraction class and repeated addition of two fractions.
-10. Ship class with automatic serial number and latitude/longitude.
-11. Fraction calculator with +, -, *, / and reduction to lowest terms.
-12. Multiplication table for fractions between 0 and 1 with chosen denominator.
+On Windows:
+    g++ -std=c++17 -Wall A1_multiplication_table.cpp -o program.exe
+    program.exe
 
-Notes:
-- Exercise 4 references an earlier textbook exercise not shown in the image; this
-  solution uses employee number and compensation as described in Exercise 6.
-- Exercise 6's enum includes common employee types. If your Chapter 4 Exercise 6
-  specifies a different list, adjust the enum and switch.
-- These programs are standalone teaching solutions and use modern C++ features.
+IMPORTANT
+- Compile and run one .cpp file at a time. Each file has its own main().
+- Fill in your name, enrolment number and date in the comment block at the
+  top of each program before submission.
+- G3 uses 1234 as a demonstration PIN. Change it if your instructor specifies
+  another PIN.
+- C3 uses fixed secret number 37 to match the sample interaction.
+- B4 follows the assignment's definition for 3-digit Armstrong numbers.
+- The PDF describes E6 as three separate buggy loops to fix; this solution
+  puts all three corrected versions in one program.
+- These are solutions based on the tasks in the supplied 8-page PDF.
